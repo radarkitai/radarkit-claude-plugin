@@ -1,0 +1,25 @@
+{
+  "name": "radarkit",
+  "version": "1.0.0",
+  "description": "Track answer engine optimization (AEO) with Radarkit. Compare brand visibility, competitor rankings and citations in AI answers, then review weekly recommendations with Claude.",
+  "author": {
+    "name": "Radarkit",
+    "url": "https://radarkit.ai"
+  },
+  "homepage": "https://radarkit.ai",
+  "repository": "https://github.com/radarkitai/radarkit-claude-plugin",
+  "keywords": [
+    "AEO",
+    "answer engine optimization",
+    "AI visibility",
+    "AI search",
+    "citation tracking",
+    "share of voice",
+    "competitor analysis"
+  ],
+  "icon": "./icon.png",
+  "documentationUrl": "https://radarkit.ai/docs/mcp/introduction",
+  "supportUrl": "https://radarkit.ai/contact",
+  "privacyPolicyUrl": "https://radarkit.ai/privacy",
+  "termsOfServiceUrl": "https://radarkit.ai/terms"
+}

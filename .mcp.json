@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "radarkit": {
+      "type": "http",
+      "url": "https://api.radarkit.ai/mcp"
+    }
+  }
+}

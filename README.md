@@ -1,0 +1,42 @@
+# Radarkit for Claude
+
+Use Claude to track answer engine optimization (AEO) with your Radarkit data. See how often AI answers mention your brand, which competitors rank ahead of you and which pages the answers cite.
+
+## Get started
+
+1. Enable the plugin in Claude and connect Radarkit. You need a Radarkit account with an active plan and access to a project.
+2. Sign in with Radarkit and choose your permissions. Start with **Read** for reporting. **Write** allows project changes and exports. **Agents** allows work on drafts and selected sheet rows.
+3. Ask Claude to list your Radarkit projects, then choose a project for your first report.
+
+## Try a question
+
+- How did my brand's AI visibility change over the past two weeks? Compare each model.
+- Which competitors appear in answers that leave us out? Show me the cited pages.
+- What should we work on this week? Show the evidence before making changes.
+
+## Included skills
+
+| Skill | What it helps you do |
+| --- | --- |
+| [Project setup](skills/set-up-project/SKILL.md) | Find missing connections and setup steps. |
+| [Visibility report](skills/visibility-report/SKILL.md) | Compare mentions and sentiment by model. |
+| [Share of voice](skills/competitor-share-of-voice/SKILL.md) | Compare rankings and citations. |
+| [Competitor tracking](skills/competitor-tracking/SKILL.md) | Review suggested competitors and track selected websites. |
+| [Weekly review](skills/weekly-routine/SKILL.md) | Prioritize recommendations using project evidence. |
+| [Prompt management](skills/manage-prompts/SKILL.md) | Organize customer questions and rerun tracked prompts. |
+| [Site and search](skills/site-and-search/SKILL.md) | Check audits, crawler activity and search performance. |
+| [Content editing](skills/edit-content/SKILL.md) | Review drafts and update your Brand Kit. |
+| [Actions and sheets](skills/actions-and-sheets/SKILL.md) | Review tasks and run selected agent rows. |
+| [Answer exports](skills/export-answers/SKILL.md) | Estimate the row count before creating a CSV or NDJSON file. |
+
+## Data and permissions
+
+The plugin contains Markdown instructions and a remote MCP connection. It installs no local executable, hook or background service.
+
+When Claude calls a tool, it sends the authorized request to `https://api.radarkit.ai/mcp`. Depending on the task, tool arguments can include project IDs, dates, filters, prompts, URLs, competitor domains, draft text, Brand Kit fields or selected sheet rows and contact details. Radarkit returns the requested results to Claude, which can include private project data and temporary download links. Keep those links private.
+
+Rerunning prompts sends the questions to the project's selected AI providers. Content and research tasks may access public websites. The plugin cannot send outreach emails or publish articles. Review each proposed change and its cost before approving it.
+
+Radarkit records API usage. Requests may consume project credits or export rows. Review [usage](https://radarkit.ai/settings/api/usage) or [disconnect Claude](https://radarkit.ai/settings/api/keys) at any time.
+
+[Setup guide](https://radarkit.ai/docs/mcp/setup) · [Tool costs](https://radarkit.ai/docs/mcp/tools) · [Privacy](https://radarkit.ai/privacy) · [Terms](https://radarkit.ai/terms) · [Support](https://radarkit.ai/contact)
