@@ -5,15 +5,16 @@ description: Export AI answers, sources, competitors, rankings or search queries
 
 Use this skill when the user asks for a file, a spreadsheet, a full export, or more rows than a couple of pages would return.
 
-1. Call `list_projects` and pick the project (ask if there are several and none was named).
+1. Call `list_projects` and pick the project. Ask only if several fit and none was named.
 2. Decide the export `type` from the request: `responses` for the answers themselves,
    `sources` for cited pages, `competitors`, `rankings`, or `query_fanout` for the searches the
    models ran. Default to `responses`. Default `format` to `csv`; use `ndjson` only if asked.
 3. Set the window. Exports accept up to 365 days. Narrow to specific topics with `topic_ids`
    (from `list_topics`) or specific prompts with `prompt_ids` when the user names them.
-4. Call `estimate_export` first. It is free. Tell the user the row count and how many Export
-   rows they have left, and ask for a go-ahead before creating the export. Never create an
-   export without that confirmation.
+   Choose sensible defaults and say what you chose instead of asking about each one.
+4. Call `estimate_export` first. It is free. Then ask once: give the row count, the Export
+   rows left and what the file will hold. If the user already agreed to a number of rows and
+   the estimate is within it, that is the yes.
 5. Call `create_export`. It spends Export rows equal to the row count. Then call `get_export`
    with the returned id every few seconds until `status` is `ready` (usually under a minute).
    `get_export` is free.

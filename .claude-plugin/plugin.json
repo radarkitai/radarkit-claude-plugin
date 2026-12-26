@@ -1,6 +1,7 @@
 {
   "name": "radarkit",
-  "version": "1.0.0",
+  "displayName": "Radarkit: AI Visibility & AEO",
+  "version": "1.1.1",
   "description": "Track answer engine optimization (AEO) with Radarkit. Compare brand visibility, competitor rankings and citations in AI answers, then review weekly recommendations with Claude.",
   "author": {
     "name": "Radarkit",
