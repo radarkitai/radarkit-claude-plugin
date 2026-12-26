@@ -1,8 +1,7 @@
 {
   "name": "radarkit",
-  "displayName": "Radarkit: AI Visibility & AEO",
-  "version": "1.1.1",
-  "description": "Track answer engine optimization (AEO) with Radarkit. Compare brand visibility, competitor rankings and citations in AI answers, then review weekly recommendations with Claude.",
+  "version": "1.1.2",
+  "description": "AI visibility and answer engine optimization (AEO) for your brand. Track mentions, competitor rankings and citations in AI answers, review your AEO audit, find prompts to track, and draft content and outreach.",
   "author": {
     "name": "Radarkit",
     "url": "https://radarkit.ai"
@@ -12,8 +11,12 @@
   "keywords": [
     "AEO",
     "answer engine optimization",
+    "AEO audit",
     "AI visibility",
     "AI search",
+    "GEO",
+    "generative engine optimization",
+    "brand mentions",
     "citation tracking",
     "share of voice",
     "competitor analysis"
