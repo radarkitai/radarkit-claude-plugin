@@ -11,7 +11,7 @@ Radarkit does the whole job up to the draft: it knows the sites and threads AI c
 2. Look for work that is already waiting: `list_actions` with kind `outreach` or `reddit`, and `list_sheets` with the type.
 3. Pick the targets yourself.
    - Outreach: sites whose pages name competitors but not the brand, from the actions, `top_source_domains` and `top_source_pages`. Leave out the brand's own site, competitors and social networks.
-   - Reddit: threads from the actions and from `top_source_pages` with domain `reddit.com`.
+   - Reddit: threads from the actions and Reddit pages from `top_source_pages`.
    - Take 5 to 10 unless the user gave a number.
 4. Ask once. Name the targets, the pitch in one sentence and the most it may spend: up to 2 action credits per site (1 to find the contact, 1 to draft) or 2 per Reddit thread, plus the API credits for the calls. If the user already named the work and a limit, that is the yes.
 5. After the yes, finish without more questions.

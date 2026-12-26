@@ -44,6 +44,10 @@ The skills tell Claude to do simple changes you ask for right away. Claude asks 
 
 Radarkit records API usage. Requests may consume project credits or export rows. Review [usage](https://radarkit.ai/settings/api/usage) or [disconnect Claude](https://radarkit.ai/settings/api/keys) at any time.
 
+## AI models used
+
+Radarkit writes articles, outreach emails and Reddit replies with Google's Gemini models. Tracked prompts are answered by ChatGPT (OpenAI), Gemini, AI Overviews and AI Mode (Google), Perplexity (Perplexity AI) and Copilot (Microsoft).
+
 ## Outreach contact data
 
 The Outreach Agent finds a business contact email address for websites that AI assistants cite, so you can review a pitch before you contact them.
