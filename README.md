@@ -26,7 +26,7 @@ Use Claude to track answer engine optimization (AEO) with your Radarkit data. Se
 | [Competitor tracking](skills/competitor-tracking/SKILL.md) | Review suggested competitors and track selected websites. |
 | [Weekly review](skills/weekly-routine/SKILL.md) | Prioritize recommendations using project evidence. |
 | [Prompt management](skills/manage-prompts/SKILL.md) | Choose prompts from real searches, organize them and rerun them. |
-| [Outreach and Reddit](skills/outreach-and-reddit/SKILL.md) | Find sites and threads AI cites, get a contact and draft the email or reply. |
+| Outreach and Reddit | Find sites and threads AI cites, get a contact and draft the email or reply. |
 | [Site and search](skills/site-and-search/SKILL.md) | Check audits, crawler activity and search performance. |
 | [Content editing](skills/edit-content/SKILL.md) | Review drafts and update your Brand Kit. |
 | [Actions and sheets](skills/actions-and-sheets/SKILL.md) | Review tasks and run selected agent rows. |
