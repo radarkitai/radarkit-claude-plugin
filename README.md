@@ -54,6 +54,6 @@ The Outreach Agent finds a business contact email address for websites that AI a
 
 - **Where the data comes from:** The Radarkit agent visits each site's public pages, such as its homepage, contact and about pages, and other public web pages about that site.
 - **Legal basis:** We process business contact details under legitimate interests (GDPR Article 6(1)(f)), for relevant business-to-business outreach.
-- **Removal:** If your details were found and you want them removed, email [mail@radarkit.ai](mailto:mail@radarkit.ai) with the subject "Remove my contact data". We will delete them from Radarkit.
+- **Removal:** If your details were found and you want them removed, write to us through our [contact page](https://radarkit.ai/contact) with the subject "Remove my contact data". We will delete them from Radarkit.
 
 [Setup guide](https://radarkit.ai/docs/mcp/setup) · [Tool costs](https://radarkit.ai/docs/mcp/tools) · [Privacy](https://radarkit.ai/privacy) · [Terms](https://radarkit.ai/terms) · [Support](https://radarkit.ai/contact)
