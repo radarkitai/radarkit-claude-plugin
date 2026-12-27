@@ -5,7 +5,7 @@ description: Use when the user connects Radarkit for the first time, asks how to
 
 Use when the user has just connected Radarkit, asks how to get started, or a project is missing data because its setup is not finished.
 
-1. Choose the project from `list_projects`. Ask only if several fit. Read `get_project`: `setup.to_do` lists the steps still missing, in order, with who does each.
+1. Choose the project from `list_projects`. Ask only if several fit. Read `get_project`: the `to_do` list under `setup` has the steps still missing, in order, with who does each.
 2. For the steps marked `owner` (Search Console, Bing, Agent Analytics, Site Audit, Google Analytics), give the user the links in one list and say in one line each what it unlocks. Do not attempt them yourself, and do not wait for them: go on with the steps you can do.
 3. Prepare the rest before you ask anything. Read `list_topics`, `list_prompts`, `get_brand_kit` and `list_competitors`.
    - Prompts: the questions customers ask an AI assistant. When Google or Bing is connected, take them from real searches: `get_guide` with topic `which_prompts_to_track`.
